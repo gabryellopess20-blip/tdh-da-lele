@@ -1,0 +1,39 @@
+workflows:
+  ios-tdh-da-lele:
+    name: Build iOS - TDH da LELÊ
+    instance_type: mac_mini_m2
+    max_build_duration: 30
+    environment:
+      xcode: latest
+    scripts:
+      - name: Localizar projeto Xcode e compilar .ipa sem assinatura
+        script: |
+          set -e
+          PROJ=$(find "$CM_BUILD_DIR" -maxdepth 4 -name "TDHdaLELE.xcodeproj" -print -quit)
+          if [ -z "$PROJ" ]; then
+            echo "ERRO: TDHdaLELE.xcodeproj não encontrado no repositório!"
+            ls -la "$CM_BUILD_DIR"
+            exit 1
+          fi
+          echo "Projeto encontrado em: $PROJ"
+
+          xcodebuild build \
+            -project "$PROJ" \
+            -scheme TDHdaLELE \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath "$CM_BUILD_DIR/build/derived" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY=""
+
+          mkdir -p "$CM_BUILD_DIR/build/ios/Payload"
+          cp -R "$CM_BUILD_DIR/build/derived/Build/Products/Release-iphoneos/TDHdaLELE.app" \
+            "$CM_BUILD_DIR/build/ios/Payload/"
+
+          cd "$CM_BUILD_DIR/build/ios"
+          zip -r "TDH-da-LELE-iOS-v1.2-unsigned.ipa" Payload
+          rm -rf Payload
+          ls -lh "$CM_BUILD_DIR/build/ios/TDH-da-LELE-iOS-v1.2-unsigned.ipa"
+    artifacts:
+      - build/ios/*.ipa
