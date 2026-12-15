@@ -1,0 +1,471 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B00000010000000000000001 /* TDHdaLELEApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000001 /* TDHdaLELEApp.swift */; };
+		B00000020000000000000001 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000020000000000000001 /* AppTheme.swift */; };
+		B00000030000000000000001 /* TdhModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000030000000000000001 /* TdhModels.swift */; };
+		B00000040000000000000001 /* TimeFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000040000000000000001 /* TimeFormatter.swift */; };
+		B00000050000000000000001 /* SummaryCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000050000000000000001 /* SummaryCalculator.swift */; };
+		B00000060000000000000001 /* CalendarUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000060000000000000001 /* CalendarUtils.swift */; };
+		B00000070000000000000001 /* TdhStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000070000000000000001 /* TdhStore.swift */; };
+		B00000080000000000000001 /* AgendaNotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000080000000000000001 /* AgendaNotificationManager.swift */; };
+		B00000090000000000000001 /* TdhViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000090000000000000001 /* TdhViewModel.swift */; };
+		B00000100000000000000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000100000000000000001 /* ContentView.swift */; };
+		B00000110000000000000001 /* RegistroView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000110000000000000001 /* RegistroView.swift */; };
+		B00000120000000000000001 /* AgendaView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000120000000000000001 /* AgendaView.swift */; };
+		B00000130000000000000001 /* ResumoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000130000000000000001 /* ResumoView.swift */; };
+		B00000140000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F00000140000000000000001 /* Assets.xcassets */; };
+		B00000150000000000000001 /* TdhCoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000160000000000000001 /* TdhCoreTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C00000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A00000010000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A40000010000000000000001;
+			remoteInfo = TDHdaLELE;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		F00000010000000000000001 /* TDHdaLELEApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TDHdaLELEApp.swift; sourceTree = "<group>"; };
+		F00000020000000000000001 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		F00000030000000000000001 /* TdhModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TdhModels.swift; sourceTree = "<group>"; };
+		F00000040000000000000001 /* TimeFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeFormatter.swift; sourceTree = "<group>"; };
+		F00000050000000000000001 /* SummaryCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SummaryCalculator.swift; sourceTree = "<group>"; };
+		F00000060000000000000001 /* CalendarUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarUtils.swift; sourceTree = "<group>"; };
+		F00000070000000000000001 /* TdhStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TdhStore.swift; sourceTree = "<group>"; };
+		F00000080000000000000001 /* AgendaNotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgendaNotificationManager.swift; sourceTree = "<group>"; };
+		F00000090000000000000001 /* TdhViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TdhViewModel.swift; sourceTree = "<group>"; };
+		F00000100000000000000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F00000110000000000000001 /* RegistroView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegistroView.swift; sourceTree = "<group>"; };
+		F00000120000000000000001 /* AgendaView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgendaView.swift; sourceTree = "<group>"; };
+		F00000130000000000000001 /* ResumoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResumoView.swift; sourceTree = "<group>"; };
+		F00000140000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F00000150000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F00000160000000000000001 /* TdhCoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TdhCoreTests.swift; sourceTree = "<group>"; };
+		A20000010000000000000001 /* TDHdaLELE.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TDHdaLELE.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000020000000000000001 /* TDHdaLELETests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TDHdaLELETests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D00000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D00000020000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A30000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A30000020000000000000001 /* TDHdaLELE */,
+				A30000100000000000000001 /* TDHdaLELETests */,
+				A30000110000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A30000020000000000000001 /* TDHdaLELE */ = {
+			isa = PBXGroup;
+			children = (
+				F00000010000000000000001 /* TDHdaLELEApp.swift */,
+				F00000150000000000000001 /* Info.plist */,
+				F00000140000000000000001 /* Assets.xcassets */,
+				A30000030000000000000001 /* Theme */,
+				A30000040000000000000001 /* Models */,
+				A30000050000000000000001 /* Utils */,
+				A30000060000000000000001 /* Data */,
+				A30000070000000000000001 /* Notifications */,
+				A30000080000000000000001 /* ViewModels */,
+				A30000090000000000000001 /* Views */,
+			);
+			path = TDHdaLELE;
+			sourceTree = "<group>";
+		};
+		A30000030000000000000001 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				F00000020000000000000001 /* AppTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		A30000040000000000000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F00000030000000000000001 /* TdhModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A30000050000000000000001 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				F00000040000000000000001 /* TimeFormatter.swift */,
+				F00000050000000000000001 /* SummaryCalculator.swift */,
+				F00000060000000000000001 /* CalendarUtils.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		A30000060000000000000001 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				F00000070000000000000001 /* TdhStore.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		A30000070000000000000001 /* Notifications */ = {
+			isa = PBXGroup;
+			children = (
+				F00000080000000000000001 /* AgendaNotificationManager.swift */,
+			);
+			path = Notifications;
+			sourceTree = "<group>";
+		};
+		A30000080000000000000001 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				F00000090000000000000001 /* TdhViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A30000090000000000000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F00000100000000000000001 /* ContentView.swift */,
+				F00000110000000000000001 /* RegistroView.swift */,
+				F00000120000000000000001 /* AgendaView.swift */,
+				F00000130000000000000001 /* ResumoView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A30000100000000000000001 /* TDHdaLELETests */ = {
+			isa = PBXGroup;
+			children = (
+				F00000160000000000000001 /* TdhCoreTests.swift */,
+			);
+			path = TDHdaLELETests;
+			sourceTree = "<group>";
+		};
+		A30000110000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A20000010000000000000001 /* TDHdaLELE.app */,
+				A20000020000000000000001 /* TDHdaLELETests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A40000010000000000000001 /* TDHdaLELE */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A80000020000000000000001 /* Build configuration list for PBXNativeTarget "TDHdaLELE" */;
+			buildPhases = (
+				A60000010000000000000001 /* Sources */,
+				D00000010000000000000001 /* Frameworks */,
+				A50000010000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TDHdaLELE;
+			productName = TDHdaLELE;
+			productReference = A20000010000000000000001 /* TDHdaLELE.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A40000020000000000000001 /* TDHdaLELETests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A80000030000000000000001 /* Build configuration list for PBXNativeTarget "TDHdaLELETests" */;
+			buildPhases = (
+				A60000020000000000000001 /* Sources */,
+				D00000020000000000000001 /* Frameworks */,
+				A50000020000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E00000010000000000000001 /* PBXTargetDependency */,
+			);
+			name = TDHdaLELETests;
+			productName = TDHdaLELETests;
+			productReference = A20000020000000000000001 /* TDHdaLELETests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A40000010000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					A40000020000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = A40000010000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = A80000010000000000000001 /* Build configuration list for PBXProject "TDHdaLELE" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "pt-BR";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"pt-BR",
+				Base,
+			);
+			mainGroup = A30000010000000000000001;
+			productRefGroup = A30000110000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A40000010000000000000001 /* TDHdaLELE */,
+				A40000020000000000000001 /* TDHdaLELETests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A50000010000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000140000000000000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A50000020000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A60000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000010000000000000001 /* TDHdaLELEApp.swift in Sources */,
+				B00000020000000000000001 /* AppTheme.swift in Sources */,
+				B00000030000000000000001 /* TdhModels.swift in Sources */,
+				B00000040000000000000001 /* TimeFormatter.swift in Sources */,
+				B00000050000000000000001 /* SummaryCalculator.swift in Sources */,
+				B00000060000000000000001 /* CalendarUtils.swift in Sources */,
+				B00000070000000000000001 /* TdhStore.swift in Sources */,
+				B00000080000000000000001 /* AgendaNotificationManager.swift in Sources */,
+				B00000090000000000000001 /* TdhViewModel.swift in Sources */,
+				B00000100000000000000001 /* ContentView.swift in Sources */,
+				B00000110000000000000001 /* RegistroView.swift in Sources */,
+				B00000120000000000000001 /* AgendaView.swift in Sources */,
+				B00000130000000000000001 /* ResumoView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A60000020000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000150000000000000001 /* TdhCoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E00000010000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A40000010000000000000001 /* TDHdaLELE */;
+			targetProxy = C00000010000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A70000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A70000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A70000030000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TDHdaLELE/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tdhdalele.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A70000040000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TDHdaLELE/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tdhdalele.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A70000050000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tdhdalele.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TDHdaLELE.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TDHdaLELE";
+			};
+			name = Debug;
+		};
+		A70000060000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tdhdalele.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TDHdaLELE.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TDHdaLELE";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A80000010000000000000001 /* Build configuration list for PBXProject "TDHdaLELE" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A70000010000000000000001 /* Debug */,
+				A70000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A80000020000000000000001 /* Build configuration list for PBXNativeTarget "TDHdaLELE" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A70000030000000000000001 /* Debug */,
+				A70000040000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A80000030000000000000001 /* Build configuration list for PBXNativeTarget "TDHdaLELETests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A70000050000000000000001 /* Debug */,
+				A70000060000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00000010000000000000001 /* Project object */;
+}
