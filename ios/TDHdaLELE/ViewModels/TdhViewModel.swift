@@ -130,7 +130,11 @@ final class TdhViewModel: ObservableObject {
     func requestNotificationPermission() {
         Task {
             let granted = await reminderScheduler.requestAuthorization()
-            hasNotificationPermission = granted || (await reminderScheduler.checkAuthorizationStatus())
+            if granted {
+    hasNotificationPermission = true
+} else {
+    hasNotificationPermission = await reminderScheduler.checkAuthorizationStatus()
+}
         }
     }
 
